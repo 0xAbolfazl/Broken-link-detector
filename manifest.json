@@ -1,16 +1,11 @@
+
 {
   "manifest_version": 3,
-  "name": "Broken Link Hijacking Detector",
-  "description": "Detects broken links on a webpage and displays them.",
-  "version": "1.0",
-  "permissions": [
-    "activeTab", "storage"
-  ],
-  "background": {
-    "service_worker": "background.js"
-  },
+  "name": "BLH Detector",
+  "version": "1.0.0",
+  "description": "Background broken link scanner with accurate 404 detection.",
   "action": {
-    "default_popup": "popup.html",
+    "default_popup": "index.html",
     "default_icon": {
       "16": "icons/16.png",
       "48": "icons/48.png",
@@ -21,5 +16,16 @@
     "16": "icons/16.png",
     "48": "icons/48.png",
     "128": "icons/128.png"
-  }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ]
 }
