@@ -1,18 +1,24 @@
 <!DOCTYPE html>
-<html lang="fa">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Broken Link Hijacking Detector</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Broken Link Hijacking Detector</h1>
-  <button id="toggleButton">
-    <i class="fas fa-link"></i> فعال کردن بررسی لینک‌ها
-  </button>
-  <ul id="brokenLinksList"></ul>
+  <div class="container">
+    <h2>Broken Link Hijacking Detector</h2>
+    <div class="slider-container">
+      <label class="switch">
+        <input type="checkbox" id="toggle-detection">
+        <span class="slider"></span>
+      </label>
+      <span id="status-text">Inactive</span>
+    </div>
+    <p>Click the slider to turn on/off the link detection.</p>
+  </div>
+
   <script src="popup.js"></script>
 </body>
 </html>

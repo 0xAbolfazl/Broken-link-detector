@@ -4,10 +4,10 @@
   "description": "Detects broken links on a webpage and displays them.",
   "version": "1.0",
   "permissions": [
-    "activeTab"
+    "activeTab", "storage"
   ],
   "background": {
-    "service_worker": "background.js" 
+    "service_worker": "background.js"
   },
   "action": {
     "default_popup": "popup.html",

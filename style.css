@@ -1,30 +1,92 @@
+/* Global Styles */
 body {
-  font-family: Arial, sans-serif;
-  margin: 10px;
-  width: 200px;
-  text-align: center;
-}
-
-button {
-  background-color: #4CAF50;
-  color: white;
-  padding: 10px;
-  margin-bottom: 10px;
-  border: none;
-  cursor: pointer;
-  width: 100%;
-}
-
-button:hover {
-  background-color: #45a049;
-}
-
-ul {
-  list-style-type: none;
+  font-family: 'Arial', sans-serif;
+  margin: 0;
   padding: 0;
+  background-color: #121212;
+  color: #ffffff;
+  text-align: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-li {
-  color: red;
-  font-size: 14px;
+.container {
+  padding: 30px;
+  border-radius: 8px;
+  background-color: #1f1f1f;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  width: 350px;  /* Set fixed width for better balance on desktop */
+  min-height: 250px;  /* Ensure proper height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
+
+h2 {
+  margin-bottom: 15px;
+  color: #eeeeee;
+  font-size: 22px;  /* Slightly larger font for headings */
+}
+
+p {
+  color: #b3b3b3;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+/* Slider Styles */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  border-radius: 50%;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+#status-text {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #b3b3b3;
+}
+
