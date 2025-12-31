@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 10px;
+  width: 200px;
+  text-align: center;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  color: red;
+  font-size: 14px;
+}
